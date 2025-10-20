@@ -1,6 +1,6 @@
 # 🍽️ Yummy Assignment (Flutter MVP)
  
-A Flutter-based restaurant discovery app built for the **Founding AI Engineer Candidate Assignment**.
+A Flutter-based restaurant discovery app built for the **Mobile Developer Candidate Assignment**.
  
 ## 🚀 Overview
 **Yummy** helps users discover restaurants that match their:
