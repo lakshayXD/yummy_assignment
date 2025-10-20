@@ -119,6 +119,7 @@ class _HomePageState extends State<HomePage> {
               onRefresh: () async => _applyFilters(),
               child: Scrollbar(
                 thickness: 2,
+                thumbVisibility: true,
                 child: ListView(
                   padding: const EdgeInsets.symmetric(vertical: 12),
                   children: [
