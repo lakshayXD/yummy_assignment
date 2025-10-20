@@ -8,5 +8,6 @@ class AppColors {
   static const Color gold = Color(0xFFCC9D3C);
   static const Color chipBg = Color(0xFF1A1A1A);
   static const Color grey = Color(0xFF3A3A3C);
+  static const Color secondaryGrey = Color(0xFF3A3A3C);
   static const Color accent = gold;
 }

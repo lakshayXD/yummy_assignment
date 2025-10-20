@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:yummy_assignment/constants/app_constants.dart';
 import 'package:yummy_assignment/constants/mock_data.dart';
-import 'package:yummy_assignment/screens/restaurant_detail_screen.dart';
 import 'package:yummy_assignment/theme/app_colors.dart';
 import 'package:yummy_assignment/utils/route_generator.dart';
 import 'package:yummy_assignment/widgets/restaurant_card.dart';
@@ -111,7 +110,7 @@ class _HomePageState extends State<HomePage> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Top Rated'),
+        title: const Text(AppConstants.topRatedText),
         automaticallyImplyLeading: false,
       ),
       body: loading
@@ -214,11 +213,22 @@ class _HomePageState extends State<HomePage> {
                       ),
                     ),
                     if (filtered.isEmpty)
-                      const Padding(
-                        padding: EdgeInsets.all(24.0),
-                        child: Text(
-                          'No restaurants match these filters. Try adjusting your search or removing some filters.',
-                          style: TextStyle(color: AppColors.muted),
+                      Padding(
+                        padding: const EdgeInsets.all(24.0),
+                        child: SingleChildScrollView(
+                          child: Column(
+                            children: [
+                              const Text(
+                                AppConstants.notFoundText,
+                                style: TextStyle(color: AppColors.muted),
+                              ),
+                              const SizedBox(height: 30,),
+                              Image.asset(
+                                AppConstants.noResultsIcon,
+                                height: 160,
+                              ),
+                            ],
+                          ),
                         ),
                       ),
                   ],

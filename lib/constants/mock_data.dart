@@ -1,6 +1,3 @@
-import 'package:flutter/material.dart';
-import 'package:yummy_assignment/constants/app_constants.dart';
-
 enum Dietary { vegetarian, vegan, halal, pescatarian, keto, glutenFree, allergies }
 
 class MenuItemModel {

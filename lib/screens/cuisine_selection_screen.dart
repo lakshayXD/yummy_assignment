@@ -66,7 +66,7 @@ class _CuisineSelectionScreenState extends State<CuisineSelectionScreen>
                       ),
                     ),
                     child: Text(
-                      'Next',
+                      AppConstants.nextButtonText,
                       style: TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
@@ -131,7 +131,7 @@ class _CuisineSelectionScreenState extends State<CuisineSelectionScreen>
                   end: Alignment.centerRight,
                 )
               : null,
-          color: isSelected ? null : Color(0xFF1C1C1E),
+          color: isSelected ? null : AppColors.secondaryGrey,
           borderRadius: BorderRadius.circular(30),
         ),
         child: Stack(

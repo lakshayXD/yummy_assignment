@@ -287,7 +287,6 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen>
                 ],
               ),
 
-              // --- Info Tab ---
               const Center(
                 child: Text(
                   'Info tab coming soon',
@@ -295,7 +294,6 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen>
                 ),
               ),
 
-              // --- Reviews Tab ---
               const Center(
                 child: Text(
                   'Reviews tab coming soon',

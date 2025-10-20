@@ -19,6 +19,7 @@ class AppConstants {
   static const String pescatarianIcon = 'assets/icons/pescatarian_icon.png';
   static const String ketoIcon = 'assets/icons/keto_icon.png';
   static const String allergiesIcon = 'assets/icons/allergies_icon.png';
+  static const String noResultsIcon = 'assets/icons/no_results_icon.png';
 
   static const String americanFoodIcon =
       'assets/lottie_icons/american_food.json';
@@ -43,6 +44,11 @@ class AppConstants {
       'Pick the kind of vibe you’re in the mood for!';
   static const String selectCuisineText =
       'Pick the cuisines that set the mood for your meal!';
+  static const String notFoundText =
+      'No restaurants match these filters. Try adjusting your search or removing some filters.';
+  static const String topRatedText = 'Top Rated';
+
+  static const String nextButtonText = 'Next';
   static const List<String> ambianceList = [
     'Chill',
     'Romantic',
