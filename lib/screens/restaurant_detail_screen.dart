@@ -22,7 +22,6 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen>
     _tabController = TabController(length: 3, vsync: this);
   }
 
-  // Convert enum to readable string
   String _dietaryToText(Dietary tag) {
     switch (tag) {
       case Dietary.vegetarian:
